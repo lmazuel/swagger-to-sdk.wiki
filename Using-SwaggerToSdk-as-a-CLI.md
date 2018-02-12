@@ -2,7 +2,7 @@
 
 - [Python 3.6](https://www.python.org/downloads/). You should install using admin permissions, in the system folder (i.e. program files) and activate MAXPATH features when asked at the end of the installation.
 - [Autorest](aka.ms/autorest/install)
-- A basic swagger_to_sdk.conf to your repo. Minimal is:
+- A basic swagger_to_sdk.conf in your repo. Minimal is:
 ```json
 {
   "meta": {
