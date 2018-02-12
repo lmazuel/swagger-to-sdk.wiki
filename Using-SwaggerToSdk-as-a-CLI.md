@@ -12,6 +12,7 @@ On Windows, you might need to add `%APPDATA%\Python\Python36\Scripts` to your `$
 # Usage
 
 All these commands assume your current working directory is your SDK clone folder. Add the option `-s C:/azure-sdk-for-foo` otherwise.
+By default, the CLI makes no trace at all. Use `-v` for info logs and `--debug` for debug logs.
 
 ## Generate a SDK from an absolute path of Readme
 
