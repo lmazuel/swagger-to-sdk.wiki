@@ -2,6 +2,21 @@
 
 - [Python 3.6](https://www.python.org/downloads/). You should install using admin permissions, in the system folder (i.e. program files) and activate MAXPATH features when asked at the end of the installation.
 - [Autorest](aka.ms/autorest/install)
+- A basic swagger_to_sdk.conf to your repo. Minimal is:
+```json
+{
+  "meta": {
+    "autorest_options": {
+      "python": "",
+      "sdkrel:python-sdks-folder": "."
+    },
+    "repotag": "azure-sdk-for-python",
+    "version": "0.2.0"
+  }
+}
+```
+More details on the syntax on this file on [this page](https://github.com/lmazuel/swagger-to-sdk#configuration-file-swagger_to_sdkjson-version-020-new-cli-autorest).
+
 
 # Installation
 
