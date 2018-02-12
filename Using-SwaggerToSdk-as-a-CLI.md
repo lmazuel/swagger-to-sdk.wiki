@@ -15,7 +15,7 @@
   }
 }
 ```
-More details on the syntax on this file on [this page](https://github.com/lmazuel/swagger-to-sdk#configuration-file-swagger_to_sdkjson-version-020-new-cli-autorest). Consider `projects` as deprecated, since Autorest configuration should now be in the Readme.
+More details on the syntax on this file on [this page](https://github.com/lmazuel/swagger-to-sdk#configuration-file-swagger_to_sdkjson-version-020-new-cli-autorest). If you read this page, consider `projects` as deprecated, since Autorest configuration should now be in the Readme.
 
 
 # Installation
